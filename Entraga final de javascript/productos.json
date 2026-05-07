@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "nombre": "Canarias Tradicional",
+    "descripcion": "La clásica yerba uruguaya de blend suave y aromático. Un sabor inconfundible que conquista generaciones.",
+    "precio": 9000,
+    "peso": "1kg",
+    "stock": 15,
+    "imagen": "https://http2.mlstatic.com/D_NQ_NP_969502-MLA99910439417_112025-O.webp",
+    "categoria": "sin palo"
+  },
+  {
+    "id": 2,
+    "nombre": "Canarias Té Verde Jengibre",
+    "descripcion": "Blend único de yerba mate con té verde y jengibre. Sabor refrescante, ideal para los más aventureros.",
+    "precio": 9500,
+    "peso": "1kg",
+    "stock": 10,
+    "imagen": "https://carrefourar.vtexassets.com/arquivos/ids/478927-800-450?v=638442240258970000&width=800&height=450&aspect=true",
+    "categoria": "hierbas"
+  },
+  {
+    "id": 3,
+    "nombre": "Canarias Edición Especial",
+    "descripcion": "La edición más premium de Canarias. Hojas seleccionadas con mayor tiempo de estacionamiento y sabor intenso.",
+    "precio": 9500,
+    "peso": "1kg",
+    "stock": 8,
+    "imagen": "https://jumboargentina.vtexassets.com/arquivos/ids/823112/Yerba-Canarias-Edicion-Especial-1-Kg-1-1011583.jpg?v=638508249900830000",
+    "categoria": "con palo"
+  },
+  {
+    "id": 4,
+    "nombre": "Canarias Serena",
+    "descripcion": "Yerba compuesta con hierbas medicinales. Suave, digestiva y con notas herbales únicas.",
+    "precio": 9500,
+    "peso": "1kg",
+    "stock": 12,
+    "imagen": "https://acdn-us.mitiendanube.com/stores/861/458/products/3-cab27aa8921bb5e49417201813172310-1024-1024.webp",
+    "categoria": "hierbas"
+  },
+  {
+    "id": 5,
+    "nombre": "Baldo 5kg",
+    "descripcion": "El formato familiar de la reconocida yerba Baldo. Economía y calidad para los que no pueden vivir sin su mate diario.",
+    "precio": 40000,
+    "peso": "5kg",
+    "stock": 6,
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzTDsMwcrr65NPyGmjlo1_DGQ6QBguiYySgw&s",
+    "categoria": "sin palo"
+  },
+  {
+    "id": 6,
+    "nombre": "Baldo",
+    "descripcion": "Yerba mate sin palo de alta calidad, con molienda fina y sabor concentrado. Un clásico de los paladares exigentes.",
+    "precio": 9200,
+    "peso": "1kg",
+    "stock": 20,
+    "imagen": "https://http2.mlstatic.com/D_NQ_NP_778983-MLA99443236440_112025-O.webp",
+    "categoria": "sin palo"
+  },
+  {
+    "id": 7,
+    "nombre": "Barão",
+    "descripcion": "Yerba brasilera estilo chimarrão. Molienda extrafina, color verde intenso y sabor herbáceo característico del sur de Brasil.",
+    "precio": 7400,
+    "peso": "1kg",
+    "stock": 9,
+    "imagen": "https://dcdn-us.mitiendanube.com/stores/822/254/products/200580-7d04892271c6c3207517555284913842-640-0.webp",
+    "categoria": "sin palo"
+  }
+]
